@@ -2,12 +2,12 @@
 
 Лёгкий, быстрый и настраиваемый браузер для Windows на **Rust** и **Microsoft Edge WebView2**.
 
-[![Скачать Kyro v1.2.0 для Windows](https://img.shields.io/badge/Скачать-Kyro%20v1.2.0%20(3%20МБ)-38bdf8?style=for-the-badge)](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/KyroSetup-1.2.0.exe)
+[![Скачать Kyro v1.2.1 для Windows](https://img.shields.io/badge/Скачать-Kyro%20v1.2.1%20(3%20МБ)-38bdf8?style=for-the-badge)](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/KyroSetup-1.2.1.exe)
 
 ## Установка
-1. Скачайте **[KyroSetup-1.2.0.exe](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/KyroSetup-1.2.0.exe)** (~3 МБ).
+1. Скачайте **[KyroSetup-1.2.1.exe](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/KyroSetup-1.2.1.exe)** (~3 МБ).
 2. Запустите файл — браузер установится без прав администратора, создаст ярлыки на рабочем столе и в меню «Пуск», а также зарегистрируется в списке браузеров Windows.
-3. Также доступна портативная версия без установки: **[Kyro-1.2.0-Portable.zip](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/Kyro-1.2.0-Portable.zip)**.
+3. Также доступна портативная версия без установки: **[Kyro-1.2.1-Portable.zip](https://github.com/karkaras22567890-cmyk/kyro/releases/latest/download/Kyro-1.2.1-Portable.zip)**.
 
 > **Подсказка про Windows SmartScreen:** пока у приложения нет платного сертификата подписи кода, Windows при первом запуске может показать предупреждение. Нажмите **«Подробнее» → «Выполнить в любом случае»**. Контрольные суммы каждого файла опубликованы в SHA256SUMS.txt.
 
